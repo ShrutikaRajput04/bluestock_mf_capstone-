@@ -1,0 +1,11 @@
+2026-12-17 18:56:14,675 INFO Loaded 01_fund_master.csv: 40 rows into raw_fund_master and dim_fund
+2026-12-17 18:56:15,088 INFO Loaded 02_nav_history.csv: 46000 rows into raw_nav_history and fact_nav
+2026-12-17 18:56:15,124 INFO Loaded 03_aum_by_fund_house.csv: 90 rows into raw_aum_by_fund_house and fact_aum
+2026-12-17 18:56:15,155 INFO Loaded 04_monthly_sip_inflows.csv: 48 rows into raw_monthly_sip_inflows and fact_sip
+2026-12-17 18:56:15,184 INFO Loaded 05_category_inflows.csv: 144 rows into raw_category_inflows and fact_category_inflows
+2026-12-17 18:56:15,215 INFO Loaded 06_industry_folio_count.csv: 21 rows into raw_industry_folio_count and fact_folio_count
+2026-12-17 18:56:15,252 INFO Loaded 07_scheme_performance.csv: 40 rows into raw_scheme_performance and fact_scheme_performance
+2026-12-17 18:56:15,902 INFO Loaded 08_investor_transactions.csv: 32778 rows into raw_investor_transactions and fact_transactions
+2026-12-17 18:56:15,939 INFO Loaded 09_portfolio_holdings.csv: 322 rows into raw_portfolio_holdings and fact_holdings
+2026-12-17 18:56:16,059 INFO Loaded 10_benchmark_indices.csv: 8050 rows into raw_benchmark_indices and fact_benchmark
+2026-12-17 18:56:16,064 INFO ETL complete: C:\Users\dell\Documents\Codex\2026-12-17\wa\bluestock_mf_capstone\data\db\bluestock_mf.db
